@@ -1,0 +1,756 @@
+/* ============================
+   Style général du site
+   ============================ */
+header h1{
+    color: #3f8e00;
+}
+   body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(#3f3f3f, #2f2f2f);
+    color: #1F2933;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================
+   En-tête (titre + navigation)
+   ============================ */
+header {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+/* ============================
+   Barre de navigation
+   ============================ */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #3f8e00;  /* Accent color for the button */
+    color: #ffffff;              /* Text stays white */
+    text-decoration: none;       /* Remove underline */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Optional: nice shadow */
+    transform: translateY(-2px); /* Optional: slight lift effect */
+}
+
+
+/* ============================
+   Contenu principal
+   ============================ */
+main {
+    flex: 1; /* Prend tout l’espace disponible entre header et footer */
+    padding: 30px;
+}
+
+/* ============================
+   Sections avec bordure et espacement
+   ============================ */
+section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 2px solid #E5E7EB;
+    border-radius: 10px;
+}
+
+/* ============================
+   Section HERO (Présentation)
+   ============================ */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Texte de présentation */
+.hero-text {
+    max-width: 60%;
+}
+
+/* Titre dans la section hero */
+.hero-text h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+/* Paragraphe de présentation */
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ============================
+   Icônes des réseaux sociaux
+   ============================ */
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    margin-right: 15px;
+    display: inline-block;
+}
+
+.social-icons img {
+    width: 34px;
+    height: 34px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* ============================
+   Image de profil
+   ============================ */
+.hero-image img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1f2937;
+}
+
+/* ============================
+   Pied de page (toujours en bas)
+   ============================ */
+footer {
+    text-align: center;
+    background-color: #000000;
+    color: #3f8e00;
+    padding: 15px;
+}
+/* ============================
+   Parcours Académique
+   ============================ */
+.parcours-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Carte pour chaque diplôme */
+.parcours-card {
+    background-color: #ffffff;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.parcours-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Image du diplôme */
+.parcours-card img {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Texte du diplôme */
+.parcours-info h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #1f2937;
+}
+
+.parcours-info p {
+    margin: 6px 0;
+    line-height: 1.6;
+    color: #374151;
+}
+
+/* ============================
+   Page Compétences - Skills Section
+   ============================ */
+.skills {
+    padding: 60px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.progress {
+    width: 100%;
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: #3f8e00;
+    border-radius: 10px;
+}
+
+/* ============================
+   Expériences / Stages - Timeline
+   ============================ */
+.experiences {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.experiences h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1f2937;
+}
+
+/* Timeline container */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Card for each experience */
+.experience-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+}
+
+
+/* Experience info */
+.experience-info {
+    background-color: #ffffff;
+    border: 2px solid #e5e7eb;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-info h3 {
+    margin-top: 0;
+    color: #1f2937;
+}
+
+.experience-info p {
+    margin: 5px 0;
+    color: #374151;
+    line-height: 1.6;
+}
+
+.experience-info:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Responsive for mobile */
+@media screen and (max-width: 700px) {
+    .experience-card {
+        flex-direction: column;
+    }
+
+    .timeline-dot {
+        margin-left: 0;
+    }
+}
+
+.experience-info img {
+    width: 30%;
+    max-width: 180px;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+/* Container for images inside experience */
+.experience-info {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Row layout for images only */
+.experience-info img {
+    align-self: flex-start;
+}
+
+/* Wrap images in a flex row */
+.experience-info .media-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* ============================
+   Video Styling (for future use)
+   ============================ */
+.experience-info video {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* ============================
+   Page Événements / Manifestations
+   ============================ */
+.evenements {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.evenements h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1f2937;
+}
+
+/* Grid of event cards */
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.event-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #e5e7eb;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.event-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.event-card h3 {
+    margin: 10px 0;
+    color: #1f2937;
+}
+
+.event-card p {
+    margin: 5px 0;
+    color: #374151;
+    line-height: 1.6;
+}
+
+/* ============================
+   Page Matières & TP / Projets
+   ============================ */
+.matieres {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.matieres h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1f2937;
+}
+
+/* Container of all matiere cards */
+.matieres-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Card for each matiere */
+.matiere-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    border: 2px solid #e5e7eb;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.matiere-card h3 {
+    margin-top: 0;
+    color: #1f2937;
+}
+
+.matiere-card p {
+    margin: 10px 0;
+    color: #374151;
+    line-height: 1.6;
+}
+
+.matiere-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ============================
+   Page Passions / Qualités - Split layout
+   ============================ */
+.passions {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.passions h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #1f2937;
+}
+
+/* Each passion row */
+.passion-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+/* Reverse layout for alternating rows */
+.passion-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.passion-row img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Text block */
+.passion-text {
+    max-width: 500px;
+}
+
+.passion-text h3 {
+    margin-top: 0;
+    color: #1f2937;
+}
+
+.passion-text p {
+    color: #374151;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media screen and (max-width: 800px) {
+    .passion-row,
+    .passion-row.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .passion-row img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* ============================
+   Page Contact
+   ============================ */
+.contact {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1f2937;
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #374151;
+}
+
+/* Form container */
+.contact-form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #e5e7eb;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Group fields */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Focus effect */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* Buttons */
+.form-buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.form-buttons input {
+    background-color: #1f2937;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 0 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.form-buttons input:hover {
+    background-color: #374151;
+}
+
+/* ============================
+   Page Témoignage IIT
+   ============================ */
+.temoignage {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.temoignage h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1f2937;
+}
+
+/* Content layout */
+.temoignage-content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Main text */
+.temoignage-text {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #e5e7eb;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.temoignage-text p {
+    margin-bottom: 15px;
+    color: #374151;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Quote block */
+.temoignage-quote {
+    background-color: #1f2937;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    font-style: italic;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.temoignage-quote p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.temoignage-quote span {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* ============================
+   Page Quiz
+   ============================ */
+/* ============================
+   Quiz Page Styling
+   ============================ */
+.quiz {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.quiz h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0A2540;
+}
+
+/* Question box */
+.question {
+    background-color: #F3F4F6;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.question p {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #1F2933;
+}
+
+.question label {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+/* Buttons */
+.quiz-buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.quiz-buttons button {
+    background-color: #0A2540;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.quiz-buttons button:hover {
+    background-color: #3B82F6;
+}
+
+/* Result box */
+.result-box {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #F3F4F6;
+    font-weight: bold;
+    text-align: center;
+    color: #0A2540;
+    display: none;
+}
+
+/* Answers box */
+.answers-box {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    border: 2px solid #e5e7eb;
+    display: none;
+}
+
+.answers-box h3 {
+    margin-bottom: 15px;
+    color: #0A2540;
+}
+
+.answers-box ul {
+    padding-left: 20px;
+}
+
+.answers-box li {
+    margin-bottom: 8px;
+}
+

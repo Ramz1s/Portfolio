@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/quiz.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Mon Portfolio</h1>
+    <nav>
+        <a href="../index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="evenements.html">Événements</a>
+        <a href="matieres.html">Matières</a>
+        <a href="passions.html">Passions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="temoignage.html">Témoignage</a>
+    </nav>
+</header>
+
+<main>
+    <section class="quiz">
+        <h2> Quiz Général</h2>
+
+        <form id="quizForm">
+
+            <!-- Question 1 -->
+            <div class="question">
+                <p>1. Qui a gagné la Coupe du Monde 2018 ?</p>
+                <label><input type="radio" name="q1" value="a"> Allemagne</label>
+                <label><input type="radio" name="q1" value="b"> Brésil</label>
+                <label><input type="radio" name="q1" value="c"> France</label>
+                <label><input type="radio" name="q1" value="d"> Argentine</label>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="question">
+                <p>2. Que signifie HTML ?</p>
+                <label><input type="radio" name="q2" value="a"> Hyper Text Markup Language</label>
+                <label><input type="radio" name="q2" value="b"> High Text Machine Language</label>
+                <label><input type="radio" name="q2" value="c"> Hyper Tool Multi Language</label>
+                <label><input type="radio" name="q2" value="d"> Home Tool Markup Language</label>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="question">
+                <p>3. Combien de joueurs y a-t-il dans une équipe de football ?</p>
+                <label><input type="radio" name="q3" value="a"> 9</label>
+                <label><input type="radio" name="q3" value="b"> 10</label>
+                <label><input type="radio" name="q3" value="c"> 11</label>
+                <label><input type="radio" name="q3" value="d"> 12</label>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="question">
+                <p>4. Quel langage est utilisé pour le style des pages web ?</p>
+                <label><input type="radio" name="q4" value="a"> HTML</label>
+                <label><input type="radio" name="q4" value="b"> Python</label>
+                <label><input type="radio" name="q4" value="c"> CSS</label>
+                <label><input type="radio" name="q4" value="d"> Java</label>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="question">
+                <p>5. Quel est le plus grand océan du monde ?</p>
+                <label><input type="radio" name="q5" value="a"> Atlantique</label>
+                <label><input type="radio" name="q5" value="b"> Indien</label>
+                <label><input type="radio" name="q5" value="c"> Arctique</label>
+                <label><input type="radio" name="q5" value="d"> Pacifique</label>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="question">
+                <p>6. Quel est le système d’exploitation le plus utilisé sur PC ?</p>
+                <label><input type="radio" name="q6" value="a"> Linux</label>
+                <label><input type="radio" name="q6" value="b"> macOS</label>
+                <label><input type="radio" name="q6" value="c"> Windows</label>
+                <label><input type="radio" name="q6" value="d"> Android</label>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="question">
+                <p>7. Quelle planète est la plus proche du Soleil ?</p>
+                <label><input type="radio" name="q7" value="a"> Terre</label>
+                <label><input type="radio" name="q7" value="b"> Mars</label>
+                <label><input type="radio" name="q7" value="c"> Mercure</label>
+                <label><input type="radio" name="q7" value="d"> Vénus</label>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="question">
+                <p>8. Qui est considéré comme le meilleur buteur de l’histoire du football ?</p>
+                <label><input type="radio" name="q8" value="a"> Pelé</label>
+                <label><input type="radio" name="q8" value="b"> Cristiano Ronaldo</label>
+                <label><input type="radio" name="q8" value="c"> Lionel Messi</label>
+                <label><input type="radio" name="q8" value="d"> Maradona</label>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="question">
+                <p>9. Quel langage est principalement utilisé pour rendre les pages interactives ?</p>
+                <label><input type="radio" name="q9" value="a"> HTML</label>
+                <label><input type="radio" name="q9" value="b"> CSS</label>
+                <label><input type="radio" name="q9" value="c"> JavaScript</label>
+                <label><input type="radio" name="q9" value="d"> PHP</label>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="question">
+                <p>10. Quelle est la capitale de la France ?</p>
+                <label><input type="radio" name="q10" value="a"> Lyon</label>
+                <label><input type="radio" name="q10" value="b"> Marseille</label>
+                <label><input type="radio" name="q10" value="c"> Paris</label>
+                <label><input type="radio" name="q10" value="d"> Nice</label>
+            </div>
+
+            <div class="quiz-buttons">
+                <button type="button" onclick="calculateResult()">Valider</button>
+                <button type="reset">Réinitialiser</button>
+            </div>
+
+        </form>
+
+        <div id="result" class="result-box"></div>
+        <div id="answers" class="answers-box"></div>
+
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 - Ramzi Njeh</p>
+</footer>
+</body>
+</html>
